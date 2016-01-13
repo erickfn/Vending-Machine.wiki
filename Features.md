@@ -15,8 +15,7 @@
 
 **Screenshots**
 
-<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/home.png" width="48">
-![Product List](https://github.com/erickfn/Vending-Machine/blob/master/screens/home.png) 
-![Product Details](https://github.com/erickfn/Vending-Machine/blob/master/screens/productDetails.png)
-![Confirm Purchase](https://github.com/erickfn/Vending-Machine/blob/master/screens/confirmPurchase.png)
-![Cancel Purchase](https://github.com/erickfn/Vending-Machine/blob/master/screens/cancelPurchase.png)
+<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/home.png" width="540">
+<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/productDetails.png" width="540">
+<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/confirmPurchase.png" width="540">
+<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/cancelPurchase.png" width="540">
