@@ -15,6 +15,7 @@
 
 **Screenshots**
 
+<img src="https://github.com/erickfn/Vending-Machine/blob/master/screens/home.png" width="48">
 ![Product List](https://github.com/erickfn/Vending-Machine/blob/master/screens/home.png) 
 ![Product Details](https://github.com/erickfn/Vending-Machine/blob/master/screens/productDetails.png)
 ![Confirm Purchase](https://github.com/erickfn/Vending-Machine/blob/master/screens/confirmPurchase.png)
