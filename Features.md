@@ -1,3 +1,5 @@
+**Already developed:**
+
 * It tracks current stock levels.
 * It restocks the machine using Pull-to-Refresh.
 * User can use different denominations for paying a product.
